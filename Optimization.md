@@ -11,8 +11,8 @@ Is a quick solution but does not merge vertices that move at all. This is becaus
 **Keep in mind, this option may take longer to calculate before finishing.**
 **Being the superior option**, this will perfectly respect ShapeKeys. Even if a shapekey moves a set of vertices, this will merge the doubles on said vertices but not damage or disrupt the function of any shapekey. For example, it will not seal the lips of the mouth closed, but will fix split polygons that make up the lips. 
 
-##Join All Meshes
+## Join All Meshes
 Joins all the meshes on the targeted armature together, averages islands scale, and does all of this live without freezing the viewport (much)
 
-##Join Selected Meshes
+## Join Selected Meshes
 Joins selected meshes on the targeted armature together, averages islands scale, and does all of this live without freezing the viewport (much)
