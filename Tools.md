@@ -17,3 +17,14 @@ This button will take all meshes and split them into parts based on if they're p
 ## Apply Transforms
 Applies transforms of the targeted armature and all of it's meshes.
 
+## Remove Unused ShapeKeys
+Removes unused shapekeys on every mesh attached to the targeted armature. Unused shapekeys are shapekeys that don't do anything. This won't remove shapekeys that contain the characters "=", "~", or "-".
+
+## Remove Zero Weight Bones
+Removes bones on the targeted armature that aren't weighted to any of the meshes parented to the armature. It ignores if the meshes have vertex groups for them, but instead checks if the bone actually moves anything more than .1% influence.
+
+## Merge Bones to Active
+This button will allow you to merge all selected bones to the active bone (the bright orange or bright blue outlined bone) while in edit or pose mode. It will automatically fix any weight paint issues that would arise from deleting the bones normally.
+
+## Merge Bones to Individual Parents
+This button will allow you to merge all selected bones to their parent bones while in edit or pose mode. It will automatically fix any weight paint issues that would arise from deleting the bones normally.
