@@ -25,4 +25,4 @@ Coming Soon
 
 ## Help
 
-If you need help with Cat's you can check the wiki (Coming soon).
+If you need help with Avatar Toolkit you can check this wiki, or ask in our discord!
