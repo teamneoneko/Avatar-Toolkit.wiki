@@ -1,1 +1,1 @@
-You can find the wiki at our website here: https://avatartoolkit.xyz/wiki.html
+### Avatar Toolkit is no longer in development, we have continue CATS over on our NekoNeko Git Instance [here](https://git.neoneko.org/NeoNeko/Cats-Blender-Plugin). Cats is alot better then it used to be and we are replacing external tools. Please use it instead.
